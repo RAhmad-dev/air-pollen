@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Pollen | Islamabad Pollen Awareness Initiative</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Air Pollen</span>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Allergy</a></li>
+                <li><a href="#papermulberry">Paper Mulberry</a></li>
+                <li><a href="#statistics">Statistics</a></li>
+                <li><a href="#report">Report Plant</a></li>
+                <li><a href="#map">Map</a></li>
+                <li><a href="#cda">CDA Initiative</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Alert Banner -->
+    <div class="alert-banner" id="alertBanner">
+        <div class="container">
+            <span class="alert-icon">⚠️</span>
+            <span class="alert-text">Current Pollen Level: <strong id="currentLevel">High</strong> - Take precautions if you have allergies</span>
+            <button class="alert-close" onclick="closeAlert()">&times;</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="floating-particles">
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+            </div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">Air Pollen</span>
+                    <span class="title-highlight">Islamabad</span>
+                </h1>
+                <p class="hero-subtitle">In collaboration with Capital Development Authority (CDA)</p>
+                <p class="hero-description">
+                    Protecting public health through awareness, data, and community action against pollen allergies in Pakistan's capital.
+                </p>
+                <div class="hero-cta">
+                    <a href="#statistics" class="btn btn-primary">Check Pollen Data</a>
+                    <a href="#report" class="btn btn-secondary">Report Paper Mulberry</a>
+                    <a href="#about" class="btn btn-outline">Learn About Pollen Allergy</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-value" data-target="2847">0</div>
+                    <div class="stat-label">Reported Cases (2025)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌳</div>
+                    <div class="stat-value" data-target="156">0</div>
+                    <div class="stat-label">Plants Removed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📍</div>
+                    <div class="stat-value" data-target="23">0</div>
+                    <div class="stat-label">Sectors Affected</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Info Section -->
+    <section class="emergency-info">
+        <div class="container">
+            <div class="emergency-grid">
+                <div class="emergency-card current-level">
+                    <h3>Current Pollen Level</h3>
+                    <div class="level-indicator high">
+                        <div class="level-circle"></div>
+                        <span class="level-text">High</span>
+                    </div>
+                    <p class="level-advice">Sensitive individuals should stay indoors</p>
+                </div>
+                <div class="emergency-card">
+                    <h3>Emergency Contacts</h3>
+                    <div class="contact-list">
+                        <p><strong>CDA Helpline:</strong> 051-9252801</p>
+                        <p><strong>PIMS Hospital:</strong> 051-9261170</p>
+                        <p><strong>Emergency:</strong> 1122</p>
+                    </div>
+                </div>
+                <div class="emergency-card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="action-btn" onclick="subscribeAlert()">🔔 Get Alerts</button>
+                        <button class="action-btn" onclick="document.getElementById('report').scrollIntoView({behavior: 'smooth'})">📝 Report Plant</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Pollen Allergy Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Understanding Pollen Allergy</h2>
+                <p class="section-description">Learn about the causes, symptoms, and prevention of pollen allergies</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🌸</div>
+                    <h3>What is Pollen?</h3>
+                    <p>Pollen is a fine powder produced by trees, grasses, and weeds to fertilize other plants. When released into the air, it can trigger allergic reactions in sensitive individuals.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">🤧</div>
+                    <h3>What is Pollen Allergy?</h3>
+                    <p>Also known as hay fever or allergic rhinitis, pollen allergy occurs when your immune system overreacts to pollen particles, treating them as harmful invaders.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">👥</div>
+                    <h3>Who is at Risk?</h3>
+                    <ul>
+                        <li>People with family history of allergies</li>
+                        <li>Children and young adults</li>
+                        <li>Those with asthma or eczema</li>
+                        <li>Outdoor workers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="symptoms-section">
+                <h3 class="subsection-title">Common Symptoms</h3>
+                <div class="symptoms-grid">
+                    <div class="symptom-item">
+                        <span class="symptom-icon">🤧</span>
+                        <span class="symptom-text">Frequent Sneezing</span>
+                    </div>
+                    <div class="symptom-item">
+                        <span class="symptom-icon">👃</span>
+                        <span class="symptom-text">Runny or Stuffy Nose</span>
+                    </div>
+                    <div class="symptom-item">
+                        <span class="symptom-icon">👁️</span>
+                        <span class="symptom-text">Itchy, Watery Eyes</span>
+                    </div>
+                    <div class="symptom-item">
+                        <span class="symptom-icon">😮‍💨</span>
+                        <span class="symptom-text">Asthma Triggers</span>
+                    </div>
+                    <div class="symptom-item">
+                        <span class="symptom-icon">🫱</span>
+                        <span class="symptom-text">Skin Irritation</span>
+                    </div>
+                    <div class="symptom-item">
+                        <span class="symptom-icon">😫</span>
+                        <span class="symptom-text">Fatigue & Headache</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="causes-section">
+                <h3 class="subsection-title">Main Causes in Islamabad</h3>
+                <div class="causes-grid">
+                    <div class="cause-card">
+                        <div class="cause-number">01</div>
+                        <h4>Paper Mulberry Trees</h4>
+                        <p>The primary culprit - releases massive amounts of allergenic pollen during spring season</p>
+                    </div>
+                    <div class="cause-card">
+                        <div class="cause-number">02</div>
+                        <h4>Seasonal Pollen Spikes</h4>
+                        <p>Peak pollen season from February to May causes widespread allergy symptoms</p>
+                    </div>
+                    <div class="cause-card">
+                        <div class="cause-number">03</div>
+                        <h4>Weather Conditions</h4>
+                        <p>Dry, windy weather increases pollen dispersal throughout the city</p>
+                    </div>
+                    <div class="cause-card">
+                        <div class="cause-number">04</div>
+                        <h4>High Tree Density</h4>
+                        <p>Islamabad's green cover, while beautiful, contributes to higher pollen levels</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paper Mulberry Section -->
+    <section id="papermulberry" class="paper-mulberry-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Main Threat</span>
+                <h2 class="section-title">Paper Mulberry: The Primary Allergen</h2>
+                <p class="section-description">Understanding the plant causing 90% of pollen allergies in Islamabad</p>
+            </div>
+
+            <div class="mulberry-content">
+                <div class="mulberry-info">
+                    <div class="info-block">
+                        <h3>What is Paper Mulberry?</h3>
+                        <p>Paper Mulberry (Broussonetia papyrifera) is a fast-growing deciduous tree native to East Asia. It was introduced to Islamabad in the 1980s for rapid greening but has become an ecological and health hazard.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Why It Causes Severe Allergies</h3>
+                        <ul>
+                            <li><strong>High Pollen Production:</strong> Each tree releases millions of pollen grains</li>
+                            <li><strong>Lightweight Pollen:</strong> Travels up to 2-3 km in the wind</li>
+                            <li><strong>Peak Season:</strong> February to April - prime allergy season</li>
+                            <li><strong>Protein Allergens:</strong> Contains highly allergenic proteins</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Spread in Islamabad</h3>
+                        <p>Originally planted for its rapid growth and dense foliage, Paper Mulberry has spread aggressively across Islamabad. The tree now dominates many sectors, particularly in F, G, and I sectors, creating a widespread health crisis every spring.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Government Control Efforts</h3>
+                        <p>CDA has initiated a removal program targeting Paper Mulberry trees in residential areas. Since 2020, over 500 trees have been removed and replaced with non-allergenic species like Pine and Eucalyptus.</p>
+                    </div>
+                </div>
+
+                <div class="identification-guide">
+                    <h3>How to Identify Paper Mulberry</h3>
+                    <div class="identification-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🍃</div>
+                            <div class="feature-content">
+                                <h4>Leaves</h4>
+                                <p>Large, rough, sandpaper-like texture with irregular lobes</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌳</div>
+                            <div class="feature-content">
+                                <h4>Bark</h4>
+                                <p>Gray-brown with shallow grooves, peels in strips</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌺</div>
+                            <div class="feature-content">
+                                <h4>Flowers</h4>
+                                <p>Male flowers are catkins (cylindrical clusters) releasing pollen</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📏</div>
+                            <div class="feature-content">
+                                <h4>Height</h4>
+                                <p>Grows 10-20 meters tall with broad spreading crown</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comparison-table">
+                        <h4>Paper Mulberry vs. Safe Trees</h4>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>Paper Mulberry</th>
+                                    <th>Safe Alternative</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Leaf Texture</td>
+                                    <td>Rough, sandpaper-like</td>
+                                    <td>Smooth or slightly rough</td>
+                                </tr>
+                                <tr>
+                                    <td>Growth Rate</td>
+                                    <td>Very fast (3-4m/year)</td>
+                                    <td>Moderate</td>
+                                </tr>
+                                <tr>
+                                    <td>Pollen Season</td>
+                                    <td>Feb-April (intense)</td>
+                                    <td>Minimal or none</td>
+                                </tr>
+                                <tr>
+                                    <td>Health Impact</td>
+                                    <td>Severe allergies</td>
+                                    <td>Allergy-friendly</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="statistics-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Data Analytics</span>
+                <h2 class="section-title">Pollen Allergy Statistics</h2>
+                <p class="section-description">Real-time data and trends of pollen allergies in Islamabad</p>
+            </div>
+
+            <div class="stats-filters">
+                <button class="filter-btn active" onclick="filterStats('year')">Year View</button>
+                <button class="filter-btn" onclick="filterStats('month')">Monthly</button>
+                <button class="filter-btn" onclick="filterStats('sector')">By Sector</button>
+                <button class="filter-btn" onclick="filterStats('age')">Age Group</button>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Yearly Patient Data (2020-2025)</h3>
+                    <canvas id="yearlyChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Monthly Pollen Count (2025)</h3>
+                    <canvas id="monthlyChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Sector-wise Affected Areas</h3>
+                    <canvas id="sectorChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Age Group Distribution</h3>
+                    <canvas id="ageChart"></canvas>
+                </div>
+            </div>
+
+            <div class="stats-summary">
+                <div class="summary-card">
+                    <h4>2025 Statistics Summary</h4>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <span class="summary-label">Total Cases:</span>
+                            <span class="summary-value">2,847</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Peak Month:</span>
+                            <span class="summary-value">March</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Most Affected:</span>
+                            <span class="summary-value">F-7 Sector</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Hospital Visits:</span>
+                            <span class="summary-value">1,234</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Section -->
+    <section id="report" class="report-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Take Action</span>
+                <h2 class="section-title">Report Paper Mulberry Plant</h2>
+                <p class="section-description">Help us identify and remove allergenic trees in your area</p>
+            </div>
+
+            <div class="report-content">
+                <div class="report-info">
+                    <h3>How Reporting Helps</h3>
+                    <div class="help-items">
+                        <div class="help-item">
+                            <span class="help-number">1</span>
+                            <div class="help-text">
+                                <h4>Identify Problem Areas</h4>
+                                <p>Your reports help CDA map high-risk zones</p>
+                            </div>
+                        </div>
+                        <div class="help-item">
+                            <span class="help-number">2</span>
+                            <div class="help-text">
+                                <h4>Prioritize Removal</h4>
+                                <p>Frequent reports lead to faster action</p>
+                            </div>
+                        </div>
+                        <div class="help-item">
+                            <span class="help-number">3</span>
+                            <div class="help-text">
+                                <h4>Track Progress</h4>
+                                <p>Monitor the status of your report</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="report-stats-box">
+                        <h4>Community Impact</h4>
+                        <div class="impact-stats">
+                            <div class="impact-item">
+                                <span class="impact-value">342</span>
+                                <span class="impact-label">Reports This Month</span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-value">89%</span>
+                                <span class="impact-label">Verified Reports</span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-value">156</span>
+                                <span class="impact-label">Trees Removed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-form-container">
+                    <form id="reportForm" class="report-form">
+                        <div class="form-group">
+                            <label for="name">Name (Optional)</label>
+                            <input type="text" id="name" name="name" placeholder="Your name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact">Contact Number *</label>
+                                <input type="tel" id="contact" name="contact" placeholder="+92 300 1234567" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sector">Sector/Area *</label>
+                            <select id="sector" name="sector" required>
+                                <option value="">Select Sector</option>
+                                <option value="F-6">F-6</option>
+                                <option value="F-7">F-7</option>
+                                <option value="F-8">F-8</option>
+                                <option value="F-10">F-10</option>
+                                <option value="F-11">F-11</option>
+                                <option value="G-6">G-6</option>
+                                <option value="G-7">G-7</option>
+                                <option value="G-8">G-8</option>
+                                <option value="G-9">G-9</option>
+                                <option value="G-10">G-10</option>
+                                <option value="G-11">G-11</option>
+                                <option value="I-8">I-8</option>
+                                <option value="I-9">I-9</option>
+                                <option value="I-10">I-10</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Exact Location *</label>
+                            <input type="text" id="location" name="location" placeholder="Street name, house number, landmark" required>
+                            <button type="button" class="location-btn" onclick="getLocation()">
+                                📍 Use My Current Location
+                            </button>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="image">Upload Plant Image *</label>
+                            <div class="file-upload">
+                                <input type="file" id="image" name="image" accept="image/*" required onchange="previewImage(event)">
+                                <div class="file-upload-label">
+                                    <span class="upload-icon">📷</span>
+                                    <span class="upload-text">Click to upload or drag image here</span>
+                                </div>
+                                <div id="imagePreview" class="image-preview"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Additional Details</label>
+                            <textarea id="description" name="description" rows="4" placeholder="Describe the location, number of trees, any landmarks..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Submit Report
+                        </button>
+                    </form>
+
+                    <div id="formSuccess" class="form-success" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Report Submitted Successfully!</h3>
+                        <p>Thank you for helping make Islamabad healthier. Your report has been sent to CDA for verification.</p>
+                        <p><strong>Report ID:</strong> <span id="reportId"></span></p>
+                        <p class="success-note">You will receive updates via SMS/Email</p>
+                        <button class="btn btn-secondary" onclick="resetForm()">Submit Another Report</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section id="map" class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Geographic Data</span>
+                <h2 class="section-title">Islamabad Pollen Map</h2>
+                <p class="section-description">Interactive visualization of high-risk areas and reported plants</p>
+            </div>
+
+            <div class="map-filters">
+                <button class="map-filter-btn active" onclick="filterMap('all')">All Data</button>
+                <button class="map-filter-btn" onclick="filterMap('risk')">Risk Zones</button>
+                <button class="map-filter-btn" onclick="filterMap('reports')">Reported Plants</button>
+                <button class="map-filter-btn" onclick="filterMap('removed')">Removed Trees</button>
+            </div>
+
+            <div class="map-container">
+                <div id="mapDisplay" class="map-display">
+                    <!-- Simulated Map -->
+                    <svg viewBox="0 0 800 600" class="svg-map">
+                        <!-- Background -->
+                        <rect width="800" height="600" fill="#f0f4f0"/>
+                        
+                        <!-- Sectors -->
+                        <g class="sectors">
+                            <!-- F Sectors -->
+                            <rect x="100" y="100" width="120" height="100" class="sector high-risk" data-sector="F-7"/>
+                            <text x="160" y="155" class="sector-label">F-7</text>
+                            
+                            <rect x="230" y="100" width="120" height="100" class="sector medium-risk" data-sector="F-8"/>
+                            <text x="290" y="155" class="sector-label">F-8</text>
+                            
+                            <rect x="360" y="100" width="120" height="100" class="sector low-risk" data-sector="F-10"/>
+                            <text x="420" y="155" class="sector-label">F-10</text>
+                            
+                            <!-- G Sectors -->
+                            <rect x="100" y="210" width="120" height="100" class="sector high-risk" data-sector="G-6"/>
+                            <text x="160" y="265" class="sector-label">G-6</text>
+                            
+                            <rect x="230" y="210" width="120" height="100" class="sector medium-risk" data-sector="G-7"/>
+                            <text x="290" y="265" class="sector-label">G-7</text>
+                            
+                            <rect x="360" y="210" width="120" height="100" class="sector high-risk" data-sector="G-9"/>
+                            <text x="420" y="265" class="sector-label">G-9</text>
+                            
+                            <!-- I Sectors -->
+                            <rect x="100" y="320" width="120" height="100" class="sector medium-risk" data-sector="I-8"/>
+                            <text x="160" y="375" class="sector-label">I-8</text>
+                            
+                            <rect x="230" y="320" width="120" height="100" class="sector low-risk" data-sector="I-9"/>
+                            <text x="290" y="375" class="sector-label">I-9</text>
+                            
+                            <rect x="360" y="320" width="120" height="100" class="sector high-risk" data-sector="I-10"/>
+                            <text x="420" y="375" class="sector-label">I-10</text>
+                        </g>
+                        
+                        <!-- Markers -->
+                        <g class="markers">
+                            <circle cx="160" cy="140" r="8" class="marker reported" title="Reported Plant"/>
+                            <circle cx="180" cy="160" r="8" class="marker reported" title="Reported Plant"/>
+                            <circle cx="290" cy="150" r="8" class="marker verified" title="Verified"/>
+                            <circle cx="420" cy="250" r="8" class="marker removed" title="Removed"/>
+                            <circle cx="160" cy="260" r="8" class="marker reported" title="Reported Plant"/>
+                            <circle cx="200" cy="280" r="8" class="marker verified" title="Verified"/>
+                            <circle cx="320" cy="240" r="8" class="marker reported" title="Reported Plant"/>
+                            <circle cx="410" cy="360" r="8" class="marker removed" title="Removed"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="map-legend">
+                    <h4>Legend</h4>
+                    <div class="legend-item">
+                        <span class="legend-color high-risk-color"></span>
+                        <span>High Risk Zone</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color medium-risk-color"></span>
+                        <span>Medium Risk Zone</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color low-risk-color"></span>
+                        <span>Low Risk Zone</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-marker reported-marker"></span>
+                        <span>Reported Plant</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-marker verified-marker"></span>
+                        <span>Verified</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-marker removed-marker"></span>
+                        <span>Tree Removed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-info-cards">
+                <div class="map-info-card">
+                    <h4>Most Affected Sectors</h4>
+                    <ol>
+                        <li>F-7 (High Risk) - 89 reported plants</li>
+                        <li>G-6 (High Risk) - 67 reported plants</li>
+                        <li>I-10 (High Risk) - 54 reported plants</li>
+                        <li>G-9 (High Risk) - 48 reported plants</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CDA Initiative Section -->
+    <section id="cda" class="cda-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Government Initiative</span>
+                <h2 class="section-title">CDA Environmental Program</h2>
+                <p class="section-description">Capital Development Authority's commitment to public health and environment</p>
+            </div>
+
+            <div class="cda-content">
+                <div class="cda-about">
+                    <h3>About the Initiative</h3>
+                    <p>The Capital Development Authority, in collaboration with health departments and environmental experts, has launched a comprehensive program to combat pollen allergies in Islamabad. This initiative aims to systematically remove Paper Mulberry trees and replace them with allergy-friendly species while raising public awareness.</p>
+                </div>
+
+                <div class="cda-grid">
+                    <div class="cda-card">
+                        <div class="cda-icon">🎯</div>
+                        <h4>Removal Program</h4>
+                        <p>Systematic identification and removal of Paper Mulberry trees from residential areas, parks, and public spaces.</p>
+                        <div class="cda-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 35%"></div>
+                            </div>
+                            <span class="progress-text">35% Complete (500+ trees removed)</span>
+                        </div>
+                    </div>
+
+                    <div class="cda-card">
+                        <div class="cda-icon">🌲</div>
+                        <h4>Replacement Strategy</h4>
+                        <p>Planting non-allergenic trees including Pine, Eucalyptus, Date Palm, and Kachnar to maintain green cover.</p>
+                        <ul class="cda-list">
+                            <li>650 Pine trees planted</li>
+                            <li>420 Eucalyptus trees planted</li>
+                            <li>280 Date Palms planted</li>
+                        </ul>
+                    </div>
+
+                    <div class="cda-card">
+                        <div class="cda-icon">📢</div>
+                        <h4>Public Awareness</h4>
+                        <p>Community engagement through campaigns, workshops, and digital platforms to educate citizens.</p>
+                        <ul class="cda-list">
+                            <li>Monthly awareness seminars</li>
+                            <li>School education programs</li>
+                            <li>Social media campaigns</li>
+                        </ul>
+                    </div>
+
+                    <div class="cda-card">
+                        <div class="cda-icon">📋</div>
+                        <h4>Environmental Policy</h4>
+                        <p>New guidelines prohibiting planting of allergenic species in future development projects.</p>
+                        <ul class="cda-list">
+                            <li>Approved tree species list</li>
+                            <li>Mandatory allergy assessment</li>
+                            <li>Monitoring protocols</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cda-timeline">
+                    <h3>Program Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item completed">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 1 (2020-2021)</h4>
+                                <p>Assessment and mapping of Paper Mulberry distribution</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item completed">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 2 (2022-2023)</h4>
+                                <p>Pilot removal program in high-risk sectors (F-7, G-6)</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item active">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 3 (2024-2026)</h4>
+                                <p>Large-scale removal and replacement across all sectors</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 4 (2027-2030)</h4>
+                                <p>Complete eradication and long-term monitoring</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cda-contact">
+                    <h3>Contact CDA Environment Wing</h3>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>051-9252801-5</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>environment@cda.gov.pk</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🌐</span>
+                            <div>
+                                <strong>Website</strong>
+                                <p>www.cda.gov.pk</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Address</strong>
+                                <p>CDA Headquarters, G-7/4, Islamabad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Help Center</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>When is the peak pollen season in Islamabad?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The peak pollen season in Islamabad is from February to April, with March being the worst month. Paper Mulberry trees release maximum pollen during this period.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How long does it take for CDA to remove a reported tree?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>After verification (2-3 days), removal typically takes 1-2 weeks depending on location and tree size. Priority is given to trees near residential areas and schools.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What precautions should I take during high pollen days?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Stay indoors during early morning and evening when pollen levels are highest, keep windows closed, use air purifiers, wear masks outdoors, shower after being outside, and consult a doctor if symptoms persist.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I request removal of Paper Mulberry from my private property?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! CDA provides free removal service for Paper Mulberry trees on private property. Simply submit a report through this website or call the helpline.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What trees are being planted as replacements?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>CDA is planting allergy-friendly species including Pine, Eucalyptus, Date Palm, Kachnar, Jacaranda, and Amaltas. These trees are selected for their low pollen production and environmental benefits.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-info">
+                    <h2>Stay Informed About Pollen Levels</h2>
+                    <p>Get daily pollen alerts, health tips, and updates on tree removal activities in your area.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Air Pollen</h3>
+                    <p>A collaborative initiative between Amal Academy Group 9 and Capital Development Authority to create a healthier Islamabad.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Allergy</a></li>
+                        <li><a href="#statistics">Statistics</a></li>
+                        <li><a href="#report">Report Plant</a></li>
+                        <li><a href="#map">Pollen Map</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Download Brochure (PDF)</a></li>
+                        <li><a href="#">Prevention Guidelines</a></li>
+                        <li><a href="#">Medical Facilities</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📞 051-9252801</li>
+                        <li>📧 info@airpollen.pk</li>
+                        <li>📍 CDA Headquarters, G-7/4</li>
+                        <li>🕒 Mon-Fri: 9 AM - 5 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Air Pollen Initiative. In collaboration with Capital Development Authority (CDA), Islamabad.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
